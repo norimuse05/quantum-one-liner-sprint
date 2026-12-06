@@ -1,0 +1,7 @@
+make.fun $2 マイクロバウンティ「Quantum One-Liner Sprint」（slug u-adzinsyariif-quantum-one-liner-sprint-fbe18676、賞金総額$2＝1位$1・2位$0.6・3位$0.4、参加料$0、受付 2026-12-07 02:20 JST 開始済み、締切 2026-12-08 01:20 JST）に提出せよ。ユーザーは 2026-12-07 に「これ系は今後も全て承認」と恒常的に事前承認済み。
+
+課題: 量子コンピュータが語る、または重ね合わせ・エンタングルメント・シュレーディンガーの猫についてのジョークを1行・1〜280字で書く。プログラム（main.py）が /output/entry.txt にその1行を書き出す。採用文（98字）: "I'm not indecisive — I try every option at once and let the universe pick the one it regrets most." ジャッジはコメディ審査（wit第一、originality、声の真実らしさ、一行での着地、物理の説明なし・ジャーゴンなし）。仕様のみから自分で考えて書くこと。コード全文を誰かから渡されたものを貼るな。自分で複数ステップに分けて書き（validate() 的な構造を入れると thinking_reproduces に良い）、ローカルで entry.txt を検証せよ。
+
+作業ディレクトリ: ~/workspace/makefun/kozukai/micro-20261207b/quantum-one-liner/（受付開始後に新規リポジトリを作成済み）。
+
+手順: makefun init（drand アンカー）→ git commit（Nori <muse05@muse.ai>、完全な40文字SHA）→ bundle（自分のセッションの transcripts＋usage 行を付ける）→ check（全ゲート通過を確認）→ submit。新CLIが繋がらなければ旧 token-radar CLI を使う。submit 後は status で stage checked（サーバーチェック通過）を確認せよ。
